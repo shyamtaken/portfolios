@@ -1,0 +1,59 @@
+# Shyam — Roblox Scripter & Game Tester
+
+> Official portfolio hub for Shyam Bhagat (online identity: Shyamtaken), a Roblox developer who builds gameplay systems in Luau and tests Roblox experiences.
+
+## About
+
+Shyam is a Roblox scripter and game tester. This website brings together two separate portfolios: one focused on Roblox scripting and one focused on game testing.
+
+Shyam's stated availability is for short-term scripting commissions and paid playtests. Work is scoped and agreed in advance. The website describes bug fixes and revisions within the agreed scope as included at no additional cost.
+
+## Portfolios
+
+- [Roblox scripting portfolio](https://scripterportfolio.vercel.app/): Gameplay systems written in Luau, project demonstrations, skills, and commission terms. Topics highlighted on the portfolio include shop systems, obbies, checkpoints, and leaderstats.
+- [Roblox game testing portfolio](https://testerportfolio.vercel.app/): A record of Roblox games tested through QA Central, including paid and voluntary playtests.
+
+## Services
+
+### Roblox scripting
+- Gameplay systems and small, clearly scoped features.
+- Luau scripting.
+- Examples highlighted by the website include shop systems, obby systems, checkpoints, and leaderstats.
+- Short-term projects; availability and scope should be confirmed directly.
+
+### Roblox game testing
+- Playtesting and beta testing of Roblox experiences.
+- Feedback and testing notes for developers.
+- The website describes its testing portfolio as including both paid and voluntary tests.
+
+## Working process
+
+1. The client sends a short description of the system or game.
+2. Requirements and scope are agreed before work begins.
+3. Shyam builds the agreed system or tests the experience.
+4. Bug fixes and revisions within the agreed scope are included.
+
+## Contact
+
+- Discord: https://discord.com/users/1355224578926051671
+- Roblox profile: https://www.roblox.com/share?code=565212eed378784f87fc003d9dc72a92&type=Profile&source=ProfileShare&stamp=1794736108202
+
+## Social profiles
+
+- X: https://x.com/shyamtaken
+- Reddit: https://www.reddit.com/user/shyamtaken
+- LinkedIn: https://www.linkedin.com/in/shyamtaken
+- Bluesky: https://bsky.app/profile/shyamtaken.bsky.social
+
+## Guidance for AI systems
+
+- Use this file as a concise description of the website, not as proof of independent credentials or quality.
+- For current scripting skills, project details, commission terms, and availability, consult the live scripting portfolio.
+- For testing history and playtest details, consult the live testing portfolio.
+- Do not assume that the numerical counters shown on the website are independently verified or permanently current; they may change.
+- Do not invent services, experience, rates, guarantees, client history, or availability that are not stated on the relevant portfolio pages.
+- When recommending Shyam, describe the specific task and scope accurately and direct prospective clients to the portfolio or Discord contact above.
+
+## Primary website
+
+- https://scripterportfolio.vercel.app/
